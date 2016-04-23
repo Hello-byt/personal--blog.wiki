@@ -59,7 +59,31 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
    * ||或
    * ！非 //取反
 7. 循环
-   *  
+   *  while  //与if相似 ，不满足条件无法执行
+   ```javascript
+      var count = 1;
+      while (count < 10） {
+         alert(count);
+         count++;
+      }
+   ```
+   * do..while  //至少执行一次
+   ```javascript
+       var count = 1;
+       do {
+         alert(count);
+         count++;
+       } while (count < 1);
+   ```
+   * for (**_循环读取数组，i从0开始_**)
+   ```javascrpit
+      var xx = Array("A","B","C",...);
+      for (var i = 0 ; i < xx.length; count++){
+           alert(xx[i]);
+      }
+   ```
+
+
+
     
-   
-   
+    
