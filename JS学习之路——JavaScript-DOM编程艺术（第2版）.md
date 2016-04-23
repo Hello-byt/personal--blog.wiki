@@ -54,7 +54,12 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       var yy = {name:"John",year:14,att: false};
       //声明方法2
    ```
-6. 比较操作符
+6. 逻辑操作符
+   * &&且
+   * ||或
+   * ！非 //取反
+7. 循环
+   *  
     
    
    
