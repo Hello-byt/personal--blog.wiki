@@ -116,9 +116,10 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       var number = square(20);
       alert(total);//total值现在仍为50
    ```
+
 ###第三章
 #####5个常用的DOM方法：**getElementById\getElementsByTagName\getElementsByClassName\gerAttribute\setAttribute**
-######DOM:D(document) O(object) M(model)
+#####DOM:D(document) O(object) M(model)
 1. 获取元素
    * document.getElementById("id名")
    *document.getElementsByTagName("标签名") //返回的是数组，即使只存在一个标签，返回的也是长度为1的数组
@@ -135,6 +136,28 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       var items = shopping.getElementsByClassName("class名");
       //获取该id内的所有包含该类名的元素
    ```
+   * 使用已有dom方法实现getElementsByClassName，支持新旧浏览器
+   ```javascript
+      function getElementsByClassName(node,classname) {//node 表示dom树中的搜索起点，classname表示要搜索的类名
+          if (node.getElementsByClassName) {
+              //使用新方法，支持getElementsByClassName
+              return node.getElementsByClassName(classname);
+          }else {
+              var results = new Array();
+              var elems = node.getElementsByTagName("*");
+              for (var i=0 ;i<elems.length;i++) {
+                  if (elems[i].className.indexOf(classname) != -1){//indexOf获取元素所在位置，className属性返回元素class名
+                      results[result.lenght] = elems[i];
+                  }
+              }
+              return results;
+          }
+
+      }
+   ```
+   getElementsByClassName高效方法参考链接：https://robertnyman.com/2005/11/07/the-ultimate-getelementsbyclassname/
+   
+2. 
    
      
 
