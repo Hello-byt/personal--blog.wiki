@@ -82,6 +82,41 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
            alert(xx[i]);
       }
    ```
+8. 函数
+   * 可以将函数当做一种数据类型使用
+   * 函数不仅能接收数据，还能返回数据
+   ```javascript
+      var temp_fahrenheit = 95;
+      var temp_celsius = covertToCelsius(temp_fahrenheit);
+      alert(temp_celsius);
+
+      function covertToCelsius(temp){
+          var result = temp - 32;
+          result = result / 1.8;
+          return result;
+      }
+   ```
+   * 全局变量和局部变量
+   ```javascript
+      function square(num) {
+          total = num * num // 这相当于申明了一个全局变量而非局部变量，会改变外部的total值
+          return total;
+      }
+      var total = 50;
+      var number = square(20);
+      alert(total);//total值现在为400
+   ```
+   正确写法：
+   ```javascript
+      function square(num) {
+          var total = num * num // 这申明非局部变量，不会改变外部的total值
+          return total;//返回后number的值改变
+      }
+      var total = 50;
+      var number = square(20);
+      alert(total);//total值现在仍为50
+   ```
+
 
 
 
