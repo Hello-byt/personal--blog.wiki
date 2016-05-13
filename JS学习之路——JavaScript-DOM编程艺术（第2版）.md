@@ -96,7 +96,7 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
           return result;
       }
    ```
-   * 全局变量和局部变量
+   * 全局变量和局部变量：定义局部变量，一定要使用var关键字，避免变量二义性
    ```javascript
       function square(num) {
           total = num * num // 这相当于申明了一个全局变量而非局部变量，会改变外部的total值
@@ -116,7 +116,27 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       var number = square(20);
       alert(total);//total值现在仍为50
    ```
-
+###第三章
+#####5个常用的DOM方法：**getElementById\getElementsByTagName\getElementsByClassName\gerAttribute\setAttribute**
+######DOM:D(document) O(object) M(model)
+1. 获取元素
+   * document.getElementById("id名")
+   *document.getElementsByTagName("标签名") //返回的是数组，即使只存在一个标签，返回的也是长度为1的数组
+   * 结合getElementById\getElementsByTagName
+   ```javascript
+      var shopping = document.getElementById("id名");
+      var items = shopping.getElementsByTagName("*");
+      //获取该id内的所有元素
+   ```
+   * document.getElementsByClassName("class名");//**html5新增方法，有些dom无法访问;查找带有多个类名的元素，多个类名用空格隔开**
+   * 结合getElementById\getElementsByClassName
+   ```javascript
+      var shopping = document.getElementById("id名");
+      var items = shopping.getElementsByClassName("class名");
+      //获取该id内的所有包含该类名的元素
+   ```
+   
+     
 
 
 
