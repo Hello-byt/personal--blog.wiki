@@ -168,13 +168,17 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
           }
       }
    ``` 
-   * object.setAttribute(attribute,value)//设置属性值
+   * object.setAttribute(attribute,value)//设置属性值,如果节点本身存在属性值，将被覆盖；对文档修改后，用浏览器查看源码时，属性值仍为改变前的值（先加载文档静态内容，再刷新动态，动态刷新不印象文档的静态内容）
    ```javascript
       var shopping = document.getElementsById("purchases");
       alert(shopping.getAttribute("title"));
       shopping.setAttribute("tittle","a list of goods");
       alert(shopping.getAttribute("title"));
    ```
+### 第四章
+
+
+
      
 
 
