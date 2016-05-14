@@ -157,11 +157,25 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
    ```
    getElementsByClassName高效方法参考链接：https://robertnyman.com/2005/11/07/the-ultimate-getelementsbyclassname/
    
-2. 
-   
+2. 获取元素属性和设置属性
+   * object.getAttribute(attribute),不属于document对象，只能通过元素节点调用
+   ```javascript
+      var paras = document.getElementsByTagName("P");
+      var value = paras[i].getAttribute("class/title/target/..."
+      for (var i=0;i<paras.length;i++) {
+          if (value !=null){
+              alert(value);
+          }
+      }
+   ``` 
+   * object.setAttribute(attribute,value)//设置属性值
+   ```javascript
+      var shopping = document.getElementsById("purchases");
+      alert(shopping.getAttribute("title"));
+      shopping.setAttribute("tittle","a list of goods");
+      alert(shopping.getAttribute("title"));
+   ```
      
 
 
-
-    
     
