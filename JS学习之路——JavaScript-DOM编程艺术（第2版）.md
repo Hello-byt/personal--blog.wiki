@@ -176,6 +176,26 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       alert(shopping.getAttribute("title"));
    ```
 ### 第四章
+1. setAttribute可以设置任意元素节点任意属性
+   * element.setAttribute("value","the new value");<br/>
+     与下面的语句效果等价<br/>
+     element.value = "the new value";
+   * 举例
+   ```javascript
+      <ul>
+          <li><a href="img/1.jpg" tittle="1" onclick="showPic(this);return false"></a>图片链接1</li>
+          <li><a href="img/2.jpg" tittle="2" onclick="showPic(this);return false"></a>图片链接2</li>
+          <li><a href="img/3.jpg" tittle="3" onclick="showPic(this);return false"></a>图片链接3</li>
+          //return false href的默认点击事件会被阻止，链接不会跳转；
+      </ul>
+      <div><img id="imgsrc" src="img/wait.jpg" alt="照片墙"/></div>
+      function showPic(whichpic) {
+          var source = whichpic.getAttribute("href");
+          var imgsrc = document.getElementById("imgsrc");
+          imgsrc.setAttribute("src",source);
+      }
+   ```
+   //若一个站点用到多个js文件，将js文件合并到一个文件中可以减少对站点的请求次数；
 
 
 
