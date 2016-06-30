@@ -198,19 +198,26 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
    //若一个站点用到多个js文件，将js文件合并到一个文件中可以减少对站点的请求次数；
 2. childNodes属性：用来获取任一元素的所有子元素
    * element.childNodes
-     ```javascript
-        function countBodyChildren() {
-            var body_element =  document.getElementSByTagName("body")[0];
-            alert(body_element.childNodes.length);
-        }
-        window.onload = countBodyChildren;//页面加载时调用countBodyChildren函数
-     ```
-     
+    
+   ```javascript
+      function countBodyChildren() {
+          var body_element =  document.getElementSByTagName("body")[0];
+          alert(body_element.childNodes.length);
+      }
+      window.onload = countBodyChildren;//页面加载时调用countBodyChildren函数
+   ```
+3. nodeValue属性：
+   * 接上，获取图片路径后，同时得到图片的tittle作为文本描述图片
+   * firstChild==childNodes[0]
+   * lastChild==childNodes[node.childNodes.length-1]
+   ```javascript
+      <p id="description">Choose an image</p>
 
-
-
-
-     
-
+      var text = whichpic.tittle("tittle");
+      var description = document.getElementsById("description");
+      alert(description.childNodes[0].nodeValue);//返回description第一个子节点的属性值
+      //alert(description.nodeValue);返回null，<p>元素本身的nodeValue属性为空值，<p>元素中的文本是另一种节点，它是<p>元素的第一个子节点
+   ```
+4.firstChild和lastChild
 
     
