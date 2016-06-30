@@ -196,6 +196,17 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       }
    ```
    //若一个站点用到多个js文件，将js文件合并到一个文件中可以减少对站点的请求次数；
+2. childNodes属性：用来获取任一元素的所有子元素
+   * element.childNodes
+     ```javascript
+        function countBodyChildren() {
+            var body_element =  document.getElementSByTagName("body")[0];
+            alert(body_element.childNodes.length);
+        }
+        window.onload = countBodyChildren;//页面加载时调用countBodyChildren函数
+     ```
+     
+
 
 
 
