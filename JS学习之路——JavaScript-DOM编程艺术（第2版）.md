@@ -219,5 +219,7 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
       //alert(description.nodeValue);返回null，<p>元素本身的nodeValue属性为空值，<p>元素中的文本是另一种节点，它是<p>元素的第一个子节点
    ```
 4.firstChild和lastChild
+  * node.firstChild == node.childNodes[0];
+  * node.lastChild == node.childNodes[node.childNodes.length-1];  
 
     
