@@ -222,7 +222,7 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
   * node.firstChild == node.childNodes[0];
   * node.lastChild == node.childNodes[node.childNodes.length-1];  
   * 更改showPic函数
-    ```javascript
+  ```javascript
        function showPic(whichpic) {
           var source = whichpic.getAttribute("href");
           var imgsrc = document.getElementById("imgsrc");
@@ -231,5 +231,5 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
           var description = document.getElementById("description");
           description.firstChild.nodeValue = text;
        }
-    ```
+  ```
     
