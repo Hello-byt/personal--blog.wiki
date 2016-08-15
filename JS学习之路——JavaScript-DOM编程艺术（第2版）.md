@@ -221,5 +221,15 @@ Safari和Chrome采用同一个开源Web浏览器引擎_WebKit_，Firefox采用_G
 4.firstChild和lastChild
   * node.firstChild == node.childNodes[0];
   * node.lastChild == node.childNodes[node.childNodes.length-1];  
-
+  * 更改showPic函数
+    ```javascript
+       function showPic(whichpic) {
+          var source = whichpic.getAttribute("href");
+          var imgsrc = document.getElementById("imgsrc");
+          imgsrc.setAttribute("src",source);
+          var text = whichpic.getAttribute("tittle");
+          var description = document.getElementById("description");
+          description.firstChild.nodeValue = text;
+       }
+    ```
     
